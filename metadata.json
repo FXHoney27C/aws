@@ -1,0 +1,6 @@
+{
+  "name": "Techfest Swag Wall",
+  "description": "Full-stack AWS Amplify Gen 2 wall where Techfest builders sign in with email verification, share one line about what they built, and like projects with backend-enforced ownership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
